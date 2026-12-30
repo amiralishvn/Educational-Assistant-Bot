@@ -1,0 +1,4 @@
+python-telegram-bot[job-queue]==22.8
+python-dotenv==1.2.5
+jdatetime==6.1.1
+tzdata==2026.6
